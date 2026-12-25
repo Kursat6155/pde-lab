@@ -1,0 +1,29 @@
+{
+  "explicit_stability": {
+    "n_cells": 100,
+    "dx": 0.01,
+    "alpha": 1.0,
+    "limit_dt": 5e-05,
+    "stable_dt": 4.5e-05,
+    "unstable_dt": 5.25e-05,
+    "n_steps": 120,
+    "initial_max": 0.7788007830714045,
+    "stable_final_max": 0.0676674491749784,
+    "unstable_final_max": 92.35383135805827
+  },
+  "cn_ringing": {
+    "n_cells": 80,
+    "dt": 0.01,
+    "n_steps": 1,
+    "cn_min": -0.8240607552559859,
+    "cn_max": 0.9172565303894819,
+    "implicit_euler_min": 0.00041598797729061143,
+    "implicit_euler_max": 0.8840842129724038
+  },
+  "exact_checks": {
+    "mode_decay_error_n80": 1.8113970713162786e-05,
+    "similarity_erfc_error_n160": 9.091070190214712e-05,
+    "periodic_surface_error_n96": 0.0007214703720683224,
+    "periodic_surface_phase_lag_at_x1": 1.7724538509055159
+  }
+}

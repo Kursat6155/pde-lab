@@ -1,0 +1,325 @@
+{
+  "scope": "temperature-only teaching comparison on the illustrative cable; soil moisture is not measured; not a rating method for real installations",
+  "period": {
+    "first_year": 2016,
+    "last_year": 2025,
+    "n_finite_hours": 87663
+  },
+  "fixed_summer_temperature_c": 21.311384408602148,
+  "fixed_summer_definition": "mean of finite hourly 100 cm measured temperatures in July and August 2016-2025",
+  "base": {
+    "soil_resistivity_k_m_per_w": 1.0,
+    "total_resistance_k_m_per_w": 1.1351462297044062,
+    "fixed_rating_a": 1049.3146062641908,
+    "hourly": {
+      "n_hours": 87663,
+      "mean_allowable_a": 1115.6031163507412,
+      "min_allowable_a": 1019.1798752238093,
+      "max_allowable_a": 1192.408728564688,
+      "fixed_allowable_a": 1049.3146062641908,
+      "mean_gain_current_percent": 6.317315101764676,
+      "headroom_a2_h": 12785557051.265423,
+      "fixed_a2_h": 96522322971.74107,
+      "headroom_percent_of_fixed": 13.24621772210006,
+      "non_conservative_hours": 8310,
+      "non_conservative_percent": 9.479483932788064
+    },
+    "daily": {
+      "n_days": 3653,
+      "mean_daily_allowable_a": 1115.59804944556,
+      "min_daily_allowable_a": 1019.7367594077116,
+      "max_daily_allowable_a": 1192.408728564688,
+      "non_conservative_days": 352
+    },
+    "monthly_daily": [
+      {
+        "month": 1,
+        "n_days": 310,
+        "daily_mean_allowable_a": 1173.6224884673502,
+        "daily_mean_ground_c": 4.07018817204301
+      },
+      {
+        "month": 2,
+        "n_days": 283,
+        "daily_mean_allowable_a": 1175.0122765453596,
+        "daily_mean_ground_c": 3.8646790341578328
+      },
+      {
+        "month": 3,
+        "n_days": 310,
+        "daily_mean_allowable_a": 1164.993489749243,
+        "daily_mean_ground_c": 5.324556451612903
+      },
+      {
+        "month": 4,
+        "n_days": 300,
+        "daily_mean_allowable_a": 1134.3802518473929,
+        "daily_mean_ground_c": 9.712583333333333
+      },
+      {
+        "month": 5,
+        "n_days": 310,
+        "daily_mean_allowable_a": 1099.946537823129,
+        "daily_mean_ground_c": 14.50877688172043
+      },
+      {
+        "month": 6,
+        "n_days": 300,
+        "daily_mean_allowable_a": 1062.9188527910267,
+        "daily_mean_ground_c": 19.509930555555552
+      },
+      {
+        "month": 7,
+        "n_days": 310,
+        "daily_mean_allowable_a": 1050.8577378690782,
+        "daily_mean_ground_c": 21.10489247311828
+      },
+      {
+        "month": 8,
+        "n_days": 310,
+        "daily_mean_allowable_a": 1047.681666105572,
+        "daily_mean_ground_c": 21.517876344086023
+      },
+      {
+        "month": 9,
+        "n_days": 300,
+        "daily_mean_allowable_a": 1069.286219923701,
+        "daily_mean_ground_c": 18.660416666666666
+      },
+      {
+        "month": 10,
+        "n_days": 310,
+        "daily_mean_allowable_a": 1107.794983017136,
+        "daily_mean_ground_c": 13.434032258064518
+      },
+      {
+        "month": 11,
+        "n_days": 300,
+        "daily_mean_allowable_a": 1139.7997870810418,
+        "daily_mean_ground_c": 8.945833333333333
+      },
+      {
+        "month": 12,
+        "n_days": 310,
+        "daily_mean_allowable_a": 1164.250409450251,
+        "daily_mean_ground_c": 5.437956989247311
+      }
+    ]
+  },
+  "monthly": [
+    {
+      "month": 1,
+      "n_hours": 7440,
+      "ground_mean_c": 4.070188172043011,
+      "ground_min_c": 2.1,
+      "ground_max_c": 6.3,
+      "allowable_mean_a": 1173.6224109040363,
+      "allowable_median_a": 1174.802635874328,
+      "allowable_min_a": 1158.313360017807,
+      "allowable_max_a": 1187.0192829956106,
+      "non_conservative_hours": 0
+    },
+    {
+      "month": 2,
+      "n_hours": 6792,
+      "ground_mean_c": 3.8646790341578328,
+      "ground_min_c": 1.6,
+      "ground_max_c": 7.0,
+      "allowable_mean_a": 1175.0121965509861,
+      "allowable_median_a": 1174.802635874328,
+      "allowable_min_a": 1153.459586184592,
+      "allowable_max_a": 1190.3905459132163,
+      "non_conservative_hours": 0
+    },
+    {
+      "month": 3,
+      "n_hours": 7440,
+      "ground_mean_c": 5.324556451612903,
+      "ground_min_c": 1.3,
+      "ground_max_c": 8.6,
+      "allowable_mean_a": 1164.9933909884294,
+      "allowable_median_a": 1163.8357434576342,
+      "allowable_min_a": 1142.2878014990117,
+      "allowable_max_a": 1192.408728564688,
+      "non_conservative_hours": 0
+    },
+    {
+      "month": 4,
+      "n_hours": 7200,
+      "ground_mean_c": 9.712583333333335,
+      "ground_min_c": 4.1,
+      "ground_max_c": 13.8,
+      "allowable_mean_a": 1134.3800577906397,
+      "allowable_median_a": 1135.2496087914512,
+      "allowable_min_a": 1105.1998624925136,
+      "allowable_max_a": 1173.4373795898987,
+      "non_conservative_hours": 0
+    },
+    {
+      "month": 5,
+      "n_hours": 7440,
+      "ground_mean_c": 14.50877688172043,
+      "ground_min_c": 9.8,
+      "ground_max_c": 20.3,
+      "allowable_mean_a": 1099.946271600945,
+      "allowable_median_a": 1099.3829807212903,
+      "allowable_min_a": 1057.0115322471668,
+      "allowable_max_a": 1133.8367275858911,
+      "non_conservative_hours": 0
+    },
+    {
+      "month": 6,
+      "n_hours": 7200,
+      "ground_mean_c": 19.509930555555556,
+      "ground_min_c": 14.9,
+      "ground_max_c": 23.8,
+      "allowable_mean_a": 1062.918563800774,
+      "allowable_median_a": 1062.3060775210292,
+      "allowable_min_a": 1030.130702450152,
+      "allowable_max_a": 1097.193699463289,
+      "non_conservative_hours": 864
+    },
+    {
+      "month": 7,
+      "n_hours": 7440,
+      "ground_mean_c": 21.10489247311828,
+      "ground_min_c": 18.6,
+      "ground_max_c": 24.5,
+      "allowable_mean_a": 1050.857481246004,
+      "allowable_median_a": 1051.69033287793,
+      "allowable_min_a": 1024.6699181179429,
+      "allowable_max_a": 1069.8242610496445,
+      "non_conservative_hours": 2881
+    },
+    {
+      "month": 8,
+      "n_hours": 7440,
+      "ground_mean_c": 21.517876344086023,
+      "ground_min_c": 18.4,
+      "ground_max_c": 25.2,
+      "allowable_mean_a": 1047.6814745601812,
+      "allowable_median_a": 1047.1077823956375,
+      "allowable_min_a": 1019.1798752238093,
+      "allowable_max_a": 1071.321566556409,
+      "non_conservative_hours": 4147
+    },
+    {
+      "month": 9,
+      "n_hours": 7191,
+      "ground_mean_c": 18.65961618690029,
+      "ground_min_c": 14.3,
+      "ground_max_c": 23.0,
+      "allowable_mean_a": 1069.2919334241064,
+      "allowable_median_a": 1068.3248570036912,
+      "allowable_min_a": 1036.3363652233215,
+      "allowable_max_a": 1101.5679109602456,
+      "non_conservative_hours": 418
+    },
+    {
+      "month": 10,
+      "n_hours": 7440,
+      "ground_mean_c": 13.434032258064516,
+      "ground_min_c": 10.1,
+      "ground_max_c": 17.9,
+      "allowable_mean_a": 1107.794812443729,
+      "allowable_median_a": 1109.5425112941157,
+      "allowable_min_a": 1075.0557067264142,
+      "allowable_max_a": 1131.7140984652403,
+      "non_conservative_hours": 0
+    },
+    {
+      "month": 11,
+      "n_hours": 7200,
+      "ground_mean_c": 8.945833333333333,
+      "ground_min_c": 5.0,
+      "ground_max_c": 12.7,
+      "allowable_mean_a": 1139.7996434081856,
+      "allowable_median_a": 1139.4777411500957,
+      "allowable_min_a": 1113.1484438137638,
+      "allowable_max_a": 1167.2739658476648,
+      "non_conservative_hours": 0
+    },
+    {
+      "month": 12,
+      "n_hours": 7440,
+      "ground_mean_c": 5.437956989247312,
+      "ground_min_c": 3.2,
+      "ground_max_c": 7.5,
+      "allowable_mean_a": 1164.2503072393197,
+      "allowable_median_a": 1163.8357434576342,
+      "allowable_min_a": 1149.9800621597658,
+      "allowable_max_a": 1179.5685890578302,
+      "non_conservative_hours": 0
+    }
+  ],
+  "fixed_assumptions": [
+    {
+      "fixed_temperature_c": 15.0,
+      "fixed_rating_a": 1096.4629676476575,
+      "mean_gain_current_percent": 1.7456265526365033,
+      "headroom_percent_of_fixed": 3.716345550574356,
+      "non_conservative_hours": 33515,
+      "non_conservative_percent": 38.23163706466811
+    },
+    {
+      "fixed_temperature_c": 20.0,
+      "fixed_rating_a": 1059.2838634951418,
+      "mean_gain_current_percent": 5.316729046525093,
+      "headroom_percent_of_fixed": 11.12465594704395,
+      "non_conservative_hours": 16691,
+      "non_conservative_percent": 19.03995984622931
+    }
+  ],
+  "sensitivity": [
+    {
+      "soil_resistivity_k_m_per_w": 0.7,
+      "total_resistance_k_m_per_w": 0.9365858506943889,
+      "fixed_rating_a": 1155.2017216497459,
+      "hourly_mean_a": 1228.179454467371,
+      "hourly_min_a": 1122.0260725436701,
+      "hourly_max_a": 1312.735577990515,
+      "headroom_percent_of_fixed": 13.246217722100075,
+      "non_conservative_hours": 8310,
+      "non_conservative_percent": 9.479483932788064
+    },
+    {
+      "soil_resistivity_k_m_per_w": 1.0,
+      "total_resistance_k_m_per_w": 1.1351462297044062,
+      "fixed_rating_a": 1049.3146062641908,
+      "hourly_mean_a": 1115.6031163507412,
+      "hourly_min_a": 1019.1798752238093,
+      "hourly_max_a": 1192.408728564688,
+      "headroom_percent_of_fixed": 13.24621772210006,
+      "non_conservative_hours": 8310,
+      "non_conservative_percent": 9.479483932788064
+    },
+    {
+      "soil_resistivity_k_m_per_w": 1.5,
+      "total_resistance_k_m_per_w": 1.4660801947211015,
+      "fixed_rating_a": 923.3210999168268,
+      "hourly_mean_a": 981.6502031996523,
+      "hourly_min_a": 896.8047121301714,
+      "hourly_max_a": 1049.2335970891602,
+      "headroom_percent_of_fixed": 13.246217722100045,
+      "non_conservative_hours": 8310,
+      "non_conservative_percent": 9.479483932788064
+    },
+    {
+      "soil_resistivity_k_m_per_w": 2.5,
+      "total_resistance_k_m_per_w": 2.1279481247544925,
+      "fixed_rating_a": 766.3922519258473,
+      "hourly_mean_a": 814.8076653955134,
+      "hourly_min_a": 744.3826236929557,
+      "hourly_max_a": 870.9044982746028,
+      "headroom_percent_of_fixed": 13.246217722100036,
+      "non_conservative_hours": 8310,
+      "non_conservative_percent": 9.479483932788064
+    }
+  ],
+  "temperature_vs_resistivity": {
+    "temperature_hourly_ratio_max_to_min": 1.1699688715918162,
+    "fixed_rating_ratio_rho_0_7_to_2_5": 1.5073243743616527,
+    "note": "At fixed resistivity the measured 100 cm temperature changes the allowable current by the first ratio; changing soil resistivity from 0.7 to 2.5 K m/W changes the fixed rating by the second. Here the resistivity choice matters more."
+  },
+  "disclaimer": "This is not a rating method for real installations: it uses one illustrative cable, measured temperature at one station and no soil moisture, drying, dielectric or screen losses, or thermal history."
+}

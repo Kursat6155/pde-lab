@@ -1,0 +1,385 @@
+{
+  "description": "Error against grid spacing for every numerical solver; observed order is the least-squares slope of log(error) versus log(h).",
+  "entries": [
+    {
+      "name": "elliptic_manufactured_variable_k",
+      "expected_order": 2.0,
+      "observed_order": 2.0020774365413034,
+      "below_expected": false,
+      "order_fit": true,
+      "h": [
+        0.1,
+        0.05,
+        0.025,
+        0.0125
+      ],
+      "error": [
+        0.007225784368279031,
+        0.001795967472500326,
+        0.0004491575036480455,
+        0.00011234844337759675
+      ],
+      "fit_prefactor": 0.7246741592332726,
+      "note": ""
+    },
+    {
+      "name": "elliptic_laplace_rectangle_fourier",
+      "expected_order": 2.0,
+      "observed_order": 1.9717535682298395,
+      "below_expected": false,
+      "order_fit": true,
+      "h": [
+        0.025,
+        0.0125,
+        0.00625,
+        0.003125
+      ],
+      "error": [
+        0.0007204851518988198,
+        0.00018646536982291906,
+        4.740553582205376e-05,
+        1.1949732508176325e-05
+      ],
+      "fit_prefactor": 1.046057536913215,
+      "note": ""
+    },
+    {
+      "name": "elliptic_radial_annulus_poisson",
+      "expected_order": 2.0,
+      "observed_order": 2.000331190578706,
+      "below_expected": false,
+      "order_fit": true,
+      "h": [
+        0.04,
+        0.02,
+        0.01,
+        0.005
+      ],
+      "error": [
+        0.00020014602269456498,
+        5.000974477559553e-05,
+        1.2500629605355189e-05,
+        3.1250400131859965e-06
+      ],
+      "fit_prefactor": 0.12520734437600042,
+      "note": ""
+    },
+    {
+      "name": "parabolic_1d_mode_crank_nicolson",
+      "expected_order": 2.0,
+      "observed_order": 2.0006360421827236,
+      "below_expected": false,
+      "order_fit": true,
+      "h": [
+        0.05,
+        0.025,
+        0.0125,
+        0.00625
+      ],
+      "error": [
+        0.00029020495948894887,
+        7.247504458268716e-05,
+        1.8113970713162786e-05,
+        4.528192798891606e-06
+      ],
+      "fit_prefactor": 0.11627133608101413,
+      "note": ""
+    },
+    {
+      "name": "parabolic_2d_mode_crank_nicolson",
+      "expected_order": 2.0,
+      "observed_order": 1.9637683380117903,
+      "below_expected": false,
+      "order_fit": true,
+      "h": [
+        0.08333333333333333,
+        0.0625,
+        0.041666666666666664,
+        0.03125
+      ],
+      "error": [
+        0.0014504000101882575,
+        0.0008485984010832004,
+        0.00037865462973341035,
+        0.00021227988087291205
+      ],
+      "fit_prefactor": 0.19335234521994116,
+      "note": ""
+    },
+    {
+      "name": "parabolic_erfc_similarity",
+      "expected_order": 2.0,
+      "observed_order": 2.002574733226394,
+      "below_expected": false,
+      "order_fit": true,
+      "h": [
+        0.1,
+        0.05,
+        0.025,
+        0.0125
+      ],
+      "error": [
+        0.0014623225000013895,
+        0.00036438488273732306,
+        9.091070190214712e-05,
+        2.2728707073482735e-05
+      ],
+      "fit_prefactor": 0.1469858885347015,
+      "note": ""
+    },
+    {
+      "name": "parabolic_periodic_surface",
+      "expected_order": 2.0,
+      "observed_order": 2.0018163010872847,
+      "below_expected": false,
+      "order_fit": true,
+      "h": [
+        0.15625,
+        0.10416666666666667,
+        0.078125,
+        0.052083333333333336
+      ],
+      "error": [
+        0.0065049642775100724,
+        0.002897851660806139,
+        0.0016280058808436082,
+        0.0007214703720683224
+      ],
+      "fit_prefactor": 0.2677180483588528,
+      "note": ""
+    },
+    {
+      "name": "hyperbolic_leapfrog_wave",
+      "expected_order": 2.0,
+      "observed_order": 1.9973235955494402,
+      "below_expected": false,
+      "order_fit": true,
+      "h": [
+        0.025,
+        0.0125,
+        0.00625,
+        0.003125
+      ],
+      "error": [
+        0.02201928698463973,
+        0.005642182396003892,
+        0.001394439256074409,
+        0.0003475132604817688
+      ],
+      "fit_prefactor": 35.20619019769904,
+      "note": ""
+    },
+    {
+      "name": "membrane_radial_eigenvalue",
+      "expected_order": 2.0,
+      "observed_order": 2.0000052795351646,
+      "below_expected": false,
+      "order_fit": true,
+      "h": [
+        0.02,
+        0.01,
+        0.005,
+        0.0025
+      ],
+      "error": [
+        0.000151633054587208,
+        3.790801099601282e-05,
+        9.47698933861929e-06,
+        2.369238694566178e-06
+      ],
+      "fit_prefactor": 0.3790900381579238,
+      "note": ""
+    },
+    {
+      "name": "beam_clamped_free_root",
+      "expected_order": 2.0,
+      "observed_order": 2.0060524334769636,
+      "below_expected": false,
+      "order_fit": true,
+      "h": [
+        0.025,
+        0.0125,
+        0.00625,
+        0.003125
+      ],
+      "error": [
+        0.0004955333961507158,
+        0.0001239367406054015,
+        3.0990420519572126e-05,
+        7.634676002288288e-06
+      ],
+      "fit_prefactor": 0.8132274830573843,
+      "note": ""
+    },
+    {
+      "name": "plate_two_poisson_solves",
+      "expected_order": 2.0,
+      "observed_order": 2.0769249452572023,
+      "below_expected": false,
+      "order_fit": true,
+      "h": [
+        0.05,
+        0.025,
+        0.0125,
+        0.00625
+      ],
+      "error": [
+        1.1577099357663184e-06,
+        2.853319413277655e-07,
+        6.920466378689677e-08,
+        1.5297333879650543e-08
+      ],
+      "fit_prefactor": 0.0005968868740417801,
+      "note": ""
+    },
+    {
+      "name": "green_point_half_plane",
+      "expected_order": 2.0,
+      "observed_order": 2.050104276438153,
+      "below_expected": false,
+      "order_fit": true,
+      "h": [
+        0.03333333333333333,
+        0.016666666666666666,
+        0.008333333333333333,
+        0.004166666666666667
+      ],
+      "error": [
+        0.0006628021870236644,
+        0.00014589456069374895,
+        3.673750209426396e-05,
+        9.202040779726639e-06
+      ],
+      "fit_prefactor": 0.6800974179130492,
+      "note": ""
+    },
+    {
+      "name": "green_line_source_exponential_integral",
+      "expected_order": 2.0,
+      "observed_order": 1.8751891360207877,
+      "below_expected": true,
+      "order_fit": true,
+      "h": [
+        0.025,
+        0.0125,
+        0.00625,
+        0.003125
+      ],
+      "error": [
+        0.0001511807675607657,
+        4.1684112928153105e-05,
+        1.1349625772150151e-05,
+        3.0633665205059835e-06
+      ],
+      "fit_prefactor": 0.1534827812968245,
+      "note": "cell-centred radial heat equation with a source in the origin cell; observed order is below two because the source is regularised in the first cell and the radial cell-centred operator has a weak pre-asymptotic term near r=0"
+    },
+    {
+      "name": "cable_field_point_source",
+      "expected_order": 2.0,
+      "observed_order": 2.103057147452454,
+      "below_expected": false,
+      "order_fit": true,
+      "h": [
+        0.025,
+        0.02,
+        0.0125,
+        0.01
+      ],
+      "error": [
+        0.0003792580125310439,
+        0.00023345776220038488,
+        9.477809590974238e-05,
+        5.28040803659778e-05
+      ],
+      "fit_prefactor": 0.8898127853469098,
+      "note": ""
+    },
+    {
+      "name": "sandbox_grid_refinement",
+      "expected_order": null,
+      "observed_order": null,
+      "below_expected": false,
+      "order_fit": false,
+      "h": [
+        0.012,
+        0.008,
+        0.006,
+        0.004
+      ],
+      "error": [
+        0.6714608058173042,
+        0.5119363842556908,
+        0.39246084514536506,
+        0.09015313449093298
+      ],
+      "finest_grid_h": 0.0015,
+      "remaining_uncertainty": 0.14902221312972586,
+      "remaining_uncertainty_unit": "K",
+      "note": "difference to the finest grid, no clean order; the remaining uncertainty is the production-grid sensor difference from the h = 1.5 mm reference grid"
+    },
+    {
+      "name": "soil_half_space_erfc",
+      "expected_order": 2.0,
+      "observed_order": 1.9693052946821994,
+      "below_expected": false,
+      "order_fit": true,
+      "h": [
+        0.04,
+        0.02,
+        0.01,
+        0.005
+      ],
+      "error": [
+        0.0028238805466396393,
+        0.0007386577044906236,
+        0.00018762690318512671,
+        4.7115356444877004e-05
+      ],
+      "fit_prefactor": 1.6167296142196157,
+      "note": ""
+    },
+    {
+      "name": "cable_layered_steady_resistance",
+      "expected_order": null,
+      "observed_order": null,
+      "below_expected": false,
+      "order_fit": false,
+      "h": [
+        0.006,
+        0.004,
+        0.003
+      ],
+      "error": [
+        0.009606752016251718,
+        0.006357750440907806,
+        0.004126198013411075
+      ],
+      "finest_grid_h": 0.002,
+      "remaining_uncertainty": 0.0015608497888164319,
+      "remaining_uncertainty_unit": "K m/W",
+      "note": "difference to the finest grid, no clean order; the remaining uncertainty is the finest-grid gap to the analytic layered plus bipolar resistance"
+    },
+    {
+      "name": "runaway_conductor_resistance_pde",
+      "expected_order": null,
+      "observed_order": null,
+      "below_expected": false,
+      "order_fit": false,
+      "h": [
+        0.006,
+        0.004,
+        0.003
+      ],
+      "error": [
+        0.6253720935551641,
+        0.4154073328723271,
+        0.27090793761350085
+      ],
+      "finest_grid_h": 0.002,
+      "remaining_uncertainty": 0.1026161735626232,
+      "remaining_uncertainty_unit": "K",
+      "note": "difference to the finest grid, no clean order; the remaining uncertainty is the finest-grid temperature gap to the lumped closed form"
+    }
+  ]
+}

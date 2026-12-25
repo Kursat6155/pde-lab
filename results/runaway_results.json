@@ -1,0 +1,105 @@
+{
+  "inputs": {
+    "description": "illustrative single-core XLPE cable set, not a product",
+    "conductor_area_m2": 0.0004,
+    "conductor_r20_ohm_per_m": 4.31e-05,
+    "conductor_alpha_per_k": 0.00393,
+    "conductor_conductivity_w_per_m_k": 400.0,
+    "conductor_capacity_j_per_m3_k": 3450000.0,
+    "conductor_outer_radius_m": 0.011283791670955126,
+    "insulation_outer_radius_m": 0.022,
+    "insulation_conductivity_w_per_m_k": 0.286,
+    "insulation_capacity_j_per_m3_k": 2400000.0,
+    "sheath_outer_radius_m": 0.025,
+    "sheath_conductivity_w_per_m_k": 0.2,
+    "sheath_capacity_j_per_m3_k": 1700000.0,
+    "depth_m": 0.8,
+    "soil_resistivity_k_m_per_w": 1.0,
+    "soil_conductivity_w_per_m_k": 1.0,
+    "soil_capacity_j_per_m3_k": 2000000.0,
+    "soil_diffusivity_m2_per_s": 5e-07,
+    "maximum_conductor_temperature_c": 90.0,
+    "reference_ground_temperature_c": 20.0,
+    "soil_critical_temperature_c": 50.0,
+    "dry_soil_conductivity_factor": 0.4,
+    "spacing": "single isolated cable; mutual heating of adjacent cables is neglected",
+    "dielectric_losses": "neglected",
+    "screen_and_sheath_losses": "neglected"
+  },
+  "grid": {
+    "h_fine_m": 0.002,
+    "n_cells": 21038,
+    "pde_total_resistance_k_m_per_w": 1.1335853799155897,
+    "analytic_total_resistance_k_m_per_w": 1.1351462297044062
+  },
+  "conductor_resistance": {
+    "r20_ohm_per_m": 4.31e-05,
+    "alpha_per_k": 0.00393,
+    "r90_ohm_per_m": 5.495681e-05,
+    "lumped_analytic": {
+      "total_resistance_k_m_per_w": 1.1351462297044062,
+      "r20_alpha_s": 1.9227447382602144e-07,
+      "critical_current_a": 2280.547825178755
+    },
+    "lumped_pde_resistance": {
+      "total_resistance_k_m_per_w": 1.1335853799155897,
+      "r20_alpha_s": 1.9201009240624235e-07,
+      "critical_current_a": 2282.117344415607
+    },
+    "pde_critical": {
+      "g_critical_a2": 224.46013412707498,
+      "critical_current_a": 2282.0805733119037,
+      "critical_current_from_lumped_pde_response_a": 2282.117125308237,
+      "relative_difference": -1.6016704808025114e-05,
+      "g_bracket": [
+        67.34019735697295,
+        673.4019735697295
+      ]
+    },
+    "critical_difference_analytic_vs_pde_pct": -0.06716450554260316,
+    "current_at_90_c_A": 1060.0128841202243,
+    "ratio_90_c_to_critical": 0.4644940658610772,
+    "r90_times_current90_squared_k_per_m": 61.75097283383489,
+    "note": "The insulation temperature limit 90 \u00b0C is reached at about 46.4 % of the critical current, long before the no-steady-state current."
+  },
+  "kirchhoff_check": {
+    "n_cells": 640,
+    "max_temperature_error_k": 0.03655410374312851,
+    "exact_heat_rate_w_per_m": 78.35076416171066,
+    "numerical_boundary_flux_w_per_m": 78.27888413706692,
+    "flux_relative_error": 0.0009174131919808346,
+    "interface_radius_m": 0.09019412849387926,
+    "iterations": 45
+  },
+  "drying": {
+    "soil_critical_temperature_c": 50.0,
+    "k_moist_w_per_m_k": 1.0,
+    "k_dry_w_per_m_k": 0.4,
+    "include_conductor_resistance_temperature": true,
+    "moist_rating_a": 1060.0128841202243,
+    "drying_rating_a": 991.4023956661467,
+    "rating_loss_percent": 6.472608916543687,
+    "drying_state": {
+      "conductor_temperature_c": 90.00621819003086,
+      "iterations": 47,
+      "converged": true,
+      "dry_area_m2": 0.005703899017391308,
+      "dry_equivalent_radius_m": 0.0426099454004539
+    },
+    "exact_kirchhoff_buried": {
+      "soil_ratio_k_moist_over_k_dry": 2.5,
+      "internal_resistance_k_m_per_w": 0.4732782996710155,
+      "external_resistance_k_m_per_w": 0.6618679300333907,
+      "effective_total_resistance_k_m_per_w": 2.1279481247544925,
+      "kirchhoff_inner_value_w_per_m": 46.0,
+      "heat_rate_w_per_m": 54.04267080677443,
+      "conductor_resistance_ohm_per_m": 5.495681e-05,
+      "rating_current_a": 991.6482366980297,
+      "isothermal_surface": true,
+      "hysteresis_modelled": false
+    },
+    "pde_minus_exact_rating_percent": -0.024791153030387366,
+    "hysteresis_modelled": false,
+    "note": "Hysteresis is not modelled: the soil returns immediately to moist conductivity when it cools below the critical temperature."
+  }
+}

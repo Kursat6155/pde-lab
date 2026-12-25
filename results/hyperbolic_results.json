@@ -1,0 +1,99 @@
+{
+  "wave": {
+    "n_cells": 320,
+    "dx": 0.003125,
+    "dt": 0.0015625,
+    "courant": 0.5,
+    "t_end": 0.2,
+    "error_vs_dalembert": 0.0003475132604817688,
+    "dispersion_k": 6.283185307179586,
+    "dispersion_frequency_numeric": 6.283109607805911,
+    "dispersion_phase_speed_ratio": 0.9999879520704906,
+    "domain_of_dependence_example": [
+      0.3,
+      0.7
+    ]
+  },
+  "plucked_string": {
+    "pluck_x0": 0.3,
+    "length": 1.0,
+    "height": 0.1,
+    "slope_left": 0.33333333333333337,
+    "slope_right": -0.14285714285714288,
+    "slope_jump": 0.4761904761904763,
+    "gibbs_limit_fraction": 0.08948987223608362,
+    "square_overshoot_n50": 0.0895565509441476,
+    "square_overshoot_n200": 0.08949403894977759,
+    "slope_overshoot_n20": 0.09606352065851553,
+    "slope_overshoot_n200": 0.09007554587008802
+  },
+  "membrane": {
+    "radius": 1.0,
+    "wave_speed": 1.0,
+    "n_eig": 400,
+    "first_modes": [
+      {
+        "m": 0,
+        "n": 1,
+        "exact_zero": 2.404825557695773,
+        "numeric_zero": 2.4048231884570783,
+        "abs_error": 2.369238694566178e-06,
+        "frequency_hz": 0.38273987478100624
+      },
+      {
+        "m": 1,
+        "n": 1,
+        "exact_zero": 3.8317059702075125,
+        "numeric_zero": 3.8316975534048257,
+        "abs_error": 8.416802686816993e-06,
+        "frequency_hz": 0.6098349456332522
+      },
+      {
+        "m": 2,
+        "n": 1,
+        "exact_zero": 5.135622301840683,
+        "numeric_zero": 5.135609158620675,
+        "abs_error": 1.314322000744994e-05,
+        "frequency_hz": 0.8173596751909225
+      }
+    ],
+    "frequencies": [
+      {
+        "m": 0,
+        "n": 1,
+        "bessel_zero": 2.404825557695773,
+        "frequency_hz": 0.38273987478100624
+      },
+      {
+        "m": 0,
+        "n": 2,
+        "bessel_zero": 5.520078110286311,
+        "frequency_hz": 0.8785477175054349
+      },
+      {
+        "m": 1,
+        "n": 1,
+        "bessel_zero": 3.8317059702075125,
+        "frequency_hz": 0.6098349456332522
+      },
+      {
+        "m": 1,
+        "n": 2,
+        "bessel_zero": 7.015586669815619,
+        "frequency_hz": 1.1165652971907645
+      },
+      {
+        "m": 2,
+        "n": 1,
+        "bessel_zero": 5.135622301840683,
+        "frequency_hz": 0.8173596751909225
+      },
+      {
+        "m": 2,
+        "n": 2,
+        "bessel_zero": 8.417244140399864,
+        "frequency_hz": 1.33964601215593
+      }
+    ]
+  }
+}
