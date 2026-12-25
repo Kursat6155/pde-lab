@@ -24,8 +24,7 @@ Let $S$ be the total steady thermal resistance from conductor to ground
 lumped energy balance is
 
 $$
-T - 20 = I^2 R(T) S
-= I^2 R_{20}\left[1 + \alpha(T-20)\right]S.
+T - 20 = I^2 R(T) S = I^2 R_{20}\left[1 + \alpha(T-20)\right]S.
 $$
 
 Collecting the rise $\Delta T = T-20$ gives
@@ -51,8 +50,7 @@ dependence is linear in temperature, for a given current the nonlinear
 steady state is one shifted sparse linear solve
 
 $$
-\left(A - I^2 R_{20}\alpha D\right)T_{\mathrm{rise}}
-= I^2 R_{20} w,
+\left(A - I^2 R_{20}\alpha D\right)T_{\mathrm{rise}} = I^2 R_{20} w,
 $$
 
 where $w$ contains the conductor area weights and $D$ is diagonal on the
@@ -129,8 +127,7 @@ q = \frac{2\pi\left[\varphi(T_{\mathrm{in}})-\varphi(T_{\mathrm{out}})\right]}
 \varphi(T) =
 \begin{cases}
 k_{\mathrm{moist}}(T-T_{\mathrm{out}}), & T\le T_{\mathrm{crit}},\\
-k_{\mathrm{moist}}(T_{\mathrm{crit}}-T_{\mathrm{out}})
-+k_{\mathrm{dry}}(T-T_{\mathrm{crit}}), & T\gt T_{\mathrm{crit}}.
+k_{\mathrm{moist}}(T_{\mathrm{crit}}-T_{\mathrm{out}}) +k_{\mathrm{dry}}(T-T_{\mathrm{crit}}), & T\gt T_{\mathrm{crit}}.
 \end{cases}
 $$
 
@@ -185,16 +182,14 @@ internal layers give $q = (T_{\mathrm{cond}} - T_s)/S_{\mathrm{int}}$. For
 $T_s > T_x$ the Kirchhoff value is
 
 $$
-\varphi(T_s) = k_{\mathrm{moist}}(T_x - T_g)
-+ k_{\mathrm{dry}}(T_s - T_x).
+\varphi(T_s) = k_{\mathrm{moist}}(T_x - T_g) + k_{\mathrm{dry}}(T_s - T_x).
 $$
 
 Eliminating $T_s$ between the soil and internal-layer relations gives the
 exact steady heat rate
 
 $$
-q = \frac{(T_{\mathrm{cond}} - T_g)
-+ (v - 1)(T_x - T_g)}
+q = \frac{(T_{\mathrm{cond}} - T_g) + (v - 1)(T_x - T_g)}
 {S_{\mathrm{int}} + v\thinspace S_{\mathrm{ext}}}.
 $$
 
@@ -204,8 +199,7 @@ $S_{\mathrm{ext}} = 0.661868$ K m/W,
 
 $$
 q = \frac{70 + 1.5\times 30}
-{0.473278 + 2.5\times 0.661868}
-= \frac{115}{2.127948} = 54.04\ \mathrm{W/m}.
+{0.473278 + 2.5\times 0.661868} = \frac{115}{2.127948} = 54.04\ \mathrm{W/m}.
 $$
 
 At the 90 °C conductor resistance $R_{90} = 5.496\times 10^{-5}$

@@ -101,16 +101,14 @@ $$
 The mean surface temperature rise over ambient is therefore
 
 $$
-\Delta T_{\mathrm{surface}} = \frac{q''}{h}
-= \frac{39.22}{10} = 3.92\ \mathrm{K}.
+\Delta T_{\mathrm{surface}} = \frac{q''}{h} = \frac{39.22}{10} = 3.92\ \mathrm{K}.
 $$
 
 Most of the temperature rise is inside the sand. With a simple one-dimensional
 estimate through $0.6$ m of sand with $k = 0.3$ $\mathrm{W/(m\ K)}$,
 
 $$
-\Delta T_{\mathrm{sand}} = \frac{q'' d}{k}
-= \frac{39.22 \times 0.6}{0.3} = 78.4\ \mathrm{K}.
+\Delta T_{\mathrm{sand}} = \frac{q'' d}{k} = \frac{39.22 \times 0.6}{0.3} = 78.4\ \mathrm{K}.
 $$
 
 The rough total rise from the heater region to ambient is about $82$ K, far

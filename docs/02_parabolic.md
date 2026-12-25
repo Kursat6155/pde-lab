@@ -31,8 +31,7 @@ The theta scheme evaluates the spatial operator partly at the old time level
 and partly at the new one:
 
 $$
-\frac{M(T^{n+1} - T^n)}{\Delta t}
-= \theta (b^{n+1} - A T^{n+1}) + (1-\theta)(b^n - A T^n).
+\frac{M(T^{n+1} - T^n)}{\Delta t} = \theta (b^{n+1} - A T^{n+1}) + (1-\theta)(b^n - A T^n).
 $$
 
 Three values matter:
@@ -64,8 +63,7 @@ $$
 The worst mode has $\sin^2 = 1$, and $|G| \le 1$ requires
 
 $$
-\Delta t \le \frac{C \Delta x^2}{2 k}
-= \frac{\Delta x^2}{2\alpha},
+\Delta t \le \frac{C \Delta x^2}{2 k} = \frac{\Delta x^2}{2\alpha},
 $$
 
 where $\alpha = k/C$ is thermal diffusivity. In two dimensions the two
@@ -100,11 +98,11 @@ physical near a jump.
 The solver is checked in three independent ways.
 
 1. **Separated mode decay.** With zero temperatures on both ends of a
-   length-$L$ interval, the initial profile $\sin(\pi x/L)$ evolves exactly as
+   interval of length $L$, the initial profile $\sin(\pi x/L)$ evolves exactly as
 
-   $$
-   T(x,t) = e^{-\alpha (\pi/L)^2 t}\sin\left(\frac{\pi x}{L}\right).
-   $$
+$$
+T(x,t) = e^{-\alpha (\pi/L)^2 t}\sin\left(\frac{\pi x}{L}\right).
+$$
 
    A two-dimensional product mode has an extra factor of two in the decay
    rate. Crank-Nicolson with $\Delta t$ proportional to $\Delta x$ gives
@@ -112,9 +110,9 @@ The solver is checked in three independent ways.
 2. **Similarity solution of a half space.** If the surface temperature is
    raised at $t = 0$ to $T_s$, the temperature at depth $x$ is
 
-   $$
-   T(x,t) = T_s\ \mathrm{erfc}\left(\frac{x}{2\sqrt{\alpha t}}\right),
-   $$
+$$
+T(x,t) = T_s\ \mathrm{erfc}\left(\frac{x}{2\sqrt{\alpha t}}\right),
+$$
 
    where $\mathrm{erfc}$ is the complementary error function. The boundary at
    large depth is placed far enough away that its influence is tiny at the
@@ -122,10 +120,10 @@ The solver is checked in three independent ways.
 3. **Periodic surface temperature.** With $T(0,t) = T_s\cos(\omega t)$ the
    temperature inside is a damped wave:
 
-   $$
-   T(x,t) = T_s e^{-\beta x}\cos(\omega t - \beta x),
-   \qquad \beta = \sqrt{\frac{\omega}{2\alpha}}.
-   $$
+$$
+T(x,t) = T_s e^{-\beta x}\cos(\omega t - \beta x),
+\qquad \beta = \sqrt{\frac{\omega}{2\alpha}}.
+$$
 
    The amplitude decays by $e^{-\beta x}$ and the wave lags the surface by
    $\beta x$ radians. For $\omega = 2\pi$ rad/s and $\alpha = 1$ the lag at
@@ -160,15 +158,13 @@ period of one day, $\omega = 2\pi / 86400 = 7.272\times 10^{-5}$ rad/s.
 With $\alpha = 5\times 10^{-7}$ $\mathrm{m^2/s}$,
 
 $$
-\beta = \sqrt{\frac{\omega}{2\alpha}}
-= \sqrt{\frac{7.272\times 10^{-5}}{1\times 10^{-6}}}
-= \sqrt{72.72} = 8.53\ \mathrm{m^{-1}}.
+\beta = \sqrt{\frac{\omega}{2\alpha}} = \sqrt{\frac{7.272\times 10^{-5}}{1\times 10^{-6}}} = \sqrt{72.72} = 8.53\ \mathrm{m^{-1}}.
 $$
 
 The amplitude falls to $e^{-1} = 37$ % at depth $1/\beta = 0.117$ m, and at
 that depth the temperature maximum lags by $1$ rad (about $3.8$ h). For
 contrast, the yearly wave with $\omega = 2\pi/(365.25\times 86400)
-= 1.991\times 10^{-7}$ rad/s has $\beta = 0.446$ m$^{-1}$, a $1/e$ depth
+= 1.991\times 10^{-7}$ rad/s has $\beta = 0.446$ $\mathrm{m^{-1}}$, a $1/e$ depth
 of $2.24$ m, and a lag of $1$ rad that corresponds to $58$ days. This is
 the damped thermal wave checked numerically above.
 

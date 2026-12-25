@@ -68,8 +68,7 @@ temperature ground surface, the method of images gives the temperature rise
 $$
 T(r,t) = \frac{q'}{4\pi k}
 \left[
-E_1\left(\frac{r^2}{4\alpha t}\right)
--
+E_1\left(\frac{r^2}{4\alpha t}\right) -
 E_1\left(\frac{r_i^2}{4\alpha t}\right)
 \right],
 $$

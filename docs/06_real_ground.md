@@ -18,8 +18,7 @@ downward. If the material has a constant thermal diffusivity $\alpha$, the
 temperature below the surface satisfies the one-dimensional heat equation
 
 $$
-\frac{\partial T}{\partial t}
-= \alpha \frac{\partial^2 T}{\partial z^2},
+\frac{\partial T}{\partial t} = \alpha \frac{\partial^2 T}{\partial z^2},
 $$
 
 where $z$ is depth below the surface. We do not know the surface temperature
@@ -44,8 +43,7 @@ For an annual period, $\omega = 2\pi/(365.25\times 86400) = 1.991\times
 10^{-7}$ rad/s. Take $\alpha = 1.0\times 10^{-6}$ $\mathrm{m^2/s}$. Then
 
 $$
-d = \sqrt{\frac{2\times 10^{-6}}{1.991\times 10^{-7}}}
-= 3.17\ \mathrm{m}.
+d = \sqrt{\frac{2\times 10^{-6}}{1.991\times 10^{-7}}} = 3.17\ \mathrm{m}.
 $$
 
 Between 5 cm and 100 cm the path is $\Delta z = 0.95$ m. The amplitude ratio
@@ -174,7 +172,7 @@ fitted linear offset and gain; time constant and map are fitted on 2012-2015
 only. This baseline has nine fitted parameters across the three depths
 (a time constant, a gain and an offset for each), while the heat equation uses
 one diffusivity for all depths. The skill score is
-$1 - \mathrm{MAE}_{\mathrm{model}} / \mathrm{MAE}_{\mathrm{baseline}}$,
+one minus the ratio of the model MAE to the baseline MAE,
 so positive values mean the physics model has smaller MAE.
 
 <!-- table:soil_baselines -->

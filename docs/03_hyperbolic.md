@@ -12,8 +12,7 @@ basic calculus, sine and cosine series, and the idea of an eigenvalue from
 For a string under tension with wave speed $c$,
 
 $$
-\frac{\partial^2 u}{\partial t^2}
-= c^2 \frac{\partial^2 u}{\partial x^2}.
+\frac{\partial^2 u}{\partial t^2} = c^2 \frac{\partial^2 u}{\partial x^2}.
 $$
 
 If the string is infinite and starts with displacement $f(x)$ and velocity
@@ -101,10 +100,8 @@ more terms are kept; the slope series is the quantity with the classical
 Gibbs overshoot. The theoretical limit is
 
 $$
-\frac{1}{\pi}\int_0^\pi \frac{\sin t}{t}\ dt - \frac{1}{2}
-= \frac{\mathrm{Si}(\pi)}{\pi} - \frac{1}{2}
-\approx 0.0894899
-= 8.949\ \text{percent of the jump}.
+\frac{1}{\pi}\int_0^\pi \frac{\sin t}{t}\ dt - \frac{1}{2} = \frac{\mathrm{Si}(\pi)}{\pi} - \frac{1}{2}
+\approx 0.0894899 = 8.949\ \text{percent of the jump}.
 $$
 
 The expression $(2/\pi)\mathrm{Si}(\pi) - 1 \approx 0.17898$ is the

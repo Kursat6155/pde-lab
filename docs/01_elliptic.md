@@ -106,9 +106,9 @@ For a boundary face at distance $d/2$ from the cell centre:
   $T_b$ between the film and the half-cell conduction to get
   $q_{\mathrm{out}} = G (T_{\mathrm{cell}} - T_{\mathrm{amb}})$ with
 
-  $$
-  G = \frac{A}{d/(2k) + 1/h}.
-  $$
+$$
+G = \frac{A}{d/(2k) + 1/h}.
+$$
 
   Add $G$ to the diagonal and $G T_{\mathrm{amb}}$ to the right-hand side.
 
@@ -156,18 +156,18 @@ the module is checked against known solutions:
 2. **Laplace on a rectangle by Fourier series.** With zero conditions on
    three sides and $T = \sin(\pi x/a)$ on the top, the exact solution is
 
-   $$
-   T(x,y) = \sin\left(\frac{\pi x}{a}\right)
-   \frac{\sinh(\pi y/a)}{\sinh(\pi b/a)}.
-   $$
+$$
+T(x,y) = \sin\left(\frac{\pi x}{a}\right)
+\frac{\sinh(\pi y/a)}{\sinh(\pi b/a)}.
+$$
 
    A constant top value is the classical infinite odd Fourier series
 
-   $$
-   T = \frac{4}{\pi}\sum_{n\ \mathrm{odd}}
-   \frac{1}{n}\sin\left(\frac{n\pi x}{a}\right)
-   \frac{\sinh(n\pi y/a)}{\sinh(n\pi b/a)}.
-   $$
+$$
+T = \frac{4}{\pi}\sum_{n\ \mathrm{odd}}
+\frac{1}{n}\sin\left(\frac{n\pi x}{a}\right)
+\frac{\sinh(n\pi y/a)}{\sinh(n\pi b/a)}.
+$$
 
    The code evaluates the ratio with exponentials to avoid overflow. The
    numerical check compares the solver and the series at four off-centre
@@ -180,10 +180,10 @@ the module is checked against known solutions:
 4. **Poisson integral formula on the disc.** A harmonic function inside a
    disc is found from its boundary values $f(\phi)$ by
 
-   $$
-   T(r,\theta) = \frac{1}{2\pi}\int_0^{2\pi}
-   \frac{R^2-r^2}{R^2-2Rr\cos(\theta-\phi)+r^2} f(\phi)\ d\phi.
-   $$
+$$
+T(r,\theta) = \frac{1}{2\pi}\int_0^{2\pi}
+\frac{R^2-r^2}{R^2-2Rr\cos(\theta-\phi)+r^2} f(\phi)\ d\phi.
+$$
 
    For $f(\phi) = 1 + 0.5\cos\phi + 0.25\sin(2\phi)$ the integral is exact
    for the polynomial harmonic function
