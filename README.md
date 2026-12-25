@@ -16,9 +16,9 @@ the final models against real measurements.
 | Same equation, side walls held at room temperature | mean absolute error **1.62 K** (second test: 3.10 K) |
 | Potsdam soil at 1 m depth, ten years not used for the fit | mean absolute error **0.238 K**, one fitted number |
 
-The boundary condition alone makes a 40 K difference in the sand box. It was
-chosen after the stated one had failed, so this is a diagnosis and not a blind
-prediction. For the soil, a running mean of the same input data reaches
+Changing only the side-wall condition removes about 39 K of error in the sand
+box. That condition was chosen after the stated one had failed, so this is a
+diagnosis and not a blind prediction. For the soil, a running mean of the same input data reaches
 0.336 K, and a calendar average 1.14 K.
 
 ![Sand box temperature maps for insulated and held sides and measured against modelled temperatures](docs/img/sandbox_temperature.png)

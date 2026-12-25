@@ -940,7 +940,7 @@ def check_headline_numbers() -> None:
         (readme, f"{case1_40:.2f} K", "README insulated MAE 40 °C"),
         (readme, f"{case2_40:.2f} K", "README held-side MAE 40 °C"),
         (readme, f"{case2_39:.2f} K", "README held-side MAE 3.9 °C"),
-        (readme, "40 K difference", "README lesson in K"),
+        (readme, f"about {case1_40 - case2_40:.0f} K of error", "README lesson in K"),
         (readme, "not a claim to be the first or the only", "priority wording"),
         (readme, "8.949 %", "Gibbs value"),
         (readme, "2.404826", "first Bessel zero"),
