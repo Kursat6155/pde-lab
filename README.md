@@ -241,6 +241,14 @@ pde-lab/
 └── setup.py                   # packages raw data into the build
 ```
 
+## Related projects
+
+- [grid-operator-sim](https://github.com/Kursat6155/grid-operator-sim): frequency, cascades and a year of grid operation, with a [browser game](https://kursat6155.github.io/grid-operator-sim/).
+- [power-systems-notebooks](https://github.com/Kursat6155/power-systems-notebooks): load flow, short circuit, economic dispatch and reliability from first principles, in five notebooks.
+- [problem-of-the-week](https://github.com/Kursat6155/problem-of-the-week): one short engineering problem every week with a machine-checked answer.
+
+All projects by topic: [topic explorer](https://kursat6155.github.io/strategos-portfolio/).
+
 ## Contributing
 
 Contributions are welcome; please read `CONTRIBUTING.md` and open an issue
