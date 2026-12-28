@@ -249,6 +249,8 @@ pde-lab/
 - [power-systems-notebooks](https://github.com/Kursat6155/power-systems-notebooks): load flow, short circuit, economic dispatch and reliability from first principles, in five notebooks.
 - [problem-of-the-week](https://github.com/Kursat6155/problem-of-the-week): one short engineering problem every week with a machine-checked answer.
 
+Try the ideas in the browser: [heat equation](https://eigenarium.com/en/sim/heat-equation/), with the stability limit of the explicit scheme, and [standing waves](https://eigenarium.com/en/sim/standing-waves/) on strings and membranes. Both are part of Eigenarium, my free simulation site.
+
 All projects by topic: [topic explorer](https://kursat6155.github.io/strategos-portfolio/).
 
 ## Contributing
