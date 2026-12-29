@@ -1,4 +1,6 @@
-# pde-lab
+# PDE Lab: From a Vibrating String to a Buried Power Cable
+
+A tested Python package that solves partial differential equations, from a vibrating string to the current a buried power cable can carry.
 
 [![CI](https://github.com/Kursat6155/pde-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/Kursat6155/pde-lab/actions/workflows/ci.yml)
 [![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
@@ -249,9 +251,14 @@ pde-lab/
 - [power-systems-notebooks](https://github.com/Kursat6155/power-systems-notebooks): load flow, short circuit, economic dispatch and reliability from first principles, in five notebooks.
 - [problem-of-the-week](https://github.com/Kursat6155/problem-of-the-week): one short engineering problem every week with a machine-checked answer.
 
-Try the ideas in the browser: [heat equation](https://eigenarium.com/en/sim/heat-equation/), with the stability limit of the explicit scheme, and [standing waves](https://eigenarium.com/en/sim/standing-waves/) on strings and membranes. Both are part of Eigenarium, my free simulation site.
-
 All projects by topic: [topic explorer](https://kursat6155.github.io/strategos-portfolio/).
+
+## Related simulations
+
+- [Heat Equation](https://eigenarium.com/en/sim/heat-equation/): heat flow on a plate.
+- [Standing Waves](https://eigenarium.com/en/sim/standing-waves/): vibration modes of strings and plates.
+
+[Eigenarium](https://eigenarium.com/en/) is my free, open collection of interactive science simulations.
 
 ## Contributing
 
